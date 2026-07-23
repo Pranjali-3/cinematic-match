@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cinematic Match: Movie Recommendation System 🎬
 
 A premium, interactive web application built with **Streamlit** that implements a movie recommendation engine based on the **TMDB 5000 Movies Dataset**. This is a complete college project demonstrating data preprocessing, Natural Language Processing (NLP), and Content-Based Filtering techniques.
@@ -105,3 +106,6 @@ The application will automatically open a tab in your web browser. If it doesn't
 - **Demonstrate Search & Navigation**: Select a movie like *Inception*, show the details, and show how the recommendations match directors (Christopher Nolan) and themes. Click on a recommendation like *The Prestige* to navigate to it.
 - **Explain Watchlist Aggregation**: Explain to the examiner that instead of just recommending based on *one* movie, the app aggregates all movies in the watchlist to build a "User Profile Vector" (hybrid content-based filtering), which is an advanced feature.
 - **Show Insights**: Navigate to the Insights tab to show off data visualization skills using bar charts and line charts.
+=======
+# cinematic-match
+>>>>>>> 171b6c90c036b247f985c008b10c71f203bf2fb6
